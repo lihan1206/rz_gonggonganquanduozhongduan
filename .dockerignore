@@ -1,0 +1,14 @@
+.git
+.gitignore
+node_modules
+dist
+build
+.idea
+.vscode
+__pycache__
+.venv
+frontend/node_modules
+backend/__pycache__
+backend/.pytest_cache
+uploads
+.npm-cache
